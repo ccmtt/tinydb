@@ -8,3 +8,6 @@ dist/
 # Local Claude / Codex session metadata — not part of the project body.
 .claude/
 .codex/
+
+# macOS Finder metadata.
+.DS_Store
