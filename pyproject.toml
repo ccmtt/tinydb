@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tinydb"
+version = "0.1.0"
+description = "A small educational embedded relational database"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+tinydb = "tinydb.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tinydb*"]
